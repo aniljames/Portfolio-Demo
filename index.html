@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist Portfolio | Apple x DeepMind</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'SF Pro Display', 'sans-serif'],
+                    },
+                    colors: {
+                        appleGray: '#F5F5F7',
+                        appleBlack: '#1D1D1F',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-appleBlack antialiased font-sans selection:bg-black selection:text-white">
+    <div id="root"></div>
+
+    <!-- React and Babel via CDN for immediate local execution -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+    <!-- Feather Icons for high-end minimalist icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- App Logic -->
+    <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
